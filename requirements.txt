@@ -1,0 +1,19 @@
+# Coding Task Factory (CodeFactory) Python Dependencies
+# Requires Python >= 3.11
+#
+# Install dependencies and editable package:
+#   pip install -r requirements.txt
+#   pip install -e .
+# Or with uv:
+#   uv sync --all-groups
+
+# Core Runtime Dependencies
+anthropic>=0.49.0
+google-genai>=3.6.1
+httpx>=0.27.0
+pydantic>=2.9.0
+rich>=13.9.0
+typer>=0.15.0
+
+# Testing & Validation
+pytest>=8.3.4
